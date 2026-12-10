@@ -1,0 +1,14 @@
+# Keys and secrets never go in this repo
+.env
+.env.*
+*.key
+*.pem
+*secret*
+*credentials*
+.vercel/
+.config/
+
+# Local working files (scripts that read the API key live here)
+.context/
+node_modules/
+.DS_Store
