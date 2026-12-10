@@ -1,0 +1,110 @@
+{
+ "style_block": "Natural, candid live-action footage that continues this exact photo. Keep every person’s face, clothes, lighting and background exactly as they are. Camera: locked-off on a tripod, or at most a very slow, barely noticeable drift. No zooms, no cuts. The movement comes from the people: natural talking, small gestures, blinking, breathing. No text, captions, logos or new people. Quiet ambient sound only.",
+ "shots": [
+  {
+   "shot": "01",
+   "scene": "Confidence",
+   "clip_seconds": 6,
+   "action": "She keeps talking into the handheld mic, smiling. A small nod, and her free hand opens in one relaxed gesture. Natural blinks, hair moves slightly.",
+   "camera": "Locked-off. No push-in, no zoom."
+  },
+  {
+   "shot": "02",
+   "scene": "A few weeks of practice",
+   "clip_seconds": 6,
+   "action": "She reads her phone with a small, focused frown. Then her face relaxes into a smile, she lifts the phone a little closer and starts speaking into it like a voice note, lips moving. The person behind her shifts slightly, out of focus.",
+   "camera": "Locked-off."
+  },
+  {
+   "shot": "03",
+   "scene": "At work",
+   "clip_seconds": 3,
+   "action": "She looks up from the laptop, laughs and talks to someone just off camera, with a small head tilt.",
+   "camera": "Locked-off."
+  },
+  {
+   "shot": "04",
+   "scene": "Personal life",
+   "clip_seconds": 4,
+   "action": "Friends on the grass chat and laugh. The guy in the cap raises his drink, and the one in green talks with his hands. Sun flare flickers through the trees.",
+   "camera": "Slow sideways drift, left to right."
+  },
+  {
+   "shot": "05",
+   "scene": "Fluent by speaking",
+   "clip_seconds": 5,
+   "action": "Hands hold the phone. The thumb taps, the phone tilts slightly toward the face as if about to speak. The screen stays the same (no new UI).",
+   "camera": "Locked-off, shallow focus."
+  },
+  {
+   "shot": "06",
+   "scene": "Speak a lot, together",
+   "clip_seconds": 6,
+   "action": "She laughs and talks to him. He looks up from the tablet, answers and nods. A real back-and-forth.",
+   "camera": "Locked-off."
+  },
+  {
+   "shot": "07",
+   "scene": "Real-life scenarios",
+   "clip_seconds": 6,
+   "action": "The waiter takes the order on his phone. The man at the table points at the menu and talks to him, and the waiter nods and types.",
+   "camera": "Locked-off."
+  },
+  {
+   "shot": "07W",
+   "scene": "Real-life scenarios - woman orders",
+   "clip_seconds": 6,
+   "action": "The woman looks up from the menu, smiles and orders, pointing at a dish on the menu while she talks to the waiter. The waiter looks at her, smiles, nods and answers her, then types her order on his handheld device. Natural back-and-forth conversation.",
+   "camera": "Locked-off."
+  },
+  {
+   "shot": "08",
+   "scene": "At work",
+   "clip_seconds": 3,
+   "action": "He laughs and points at the laptop screen. She leans in and replies.",
+   "camera": "Locked-off."
+  },
+  {
+   "shot": "09",
+   "scene": "Meetings",
+   "clip_seconds": 3,
+   "action": "The presenter points at the board, then turns to the colleague and keeps talking.",
+   "camera": "Locked-off."
+  },
+  {
+   "shot": "10A",
+   "scene": "Social life A",
+   "clip_seconds": 3,
+   "action": "At the café table she playfully taps his nose, and both laugh.",
+   "camera": "Locked-off."
+  },
+  {
+   "shot": "10B",
+   "scene": "Social life B",
+   "clip_seconds": 3,
+   "action": "Friends at the outdoor lunch table laugh. The man in the jacket tells a story with his hands.",
+   "camera": "Locked-off."
+  },
+  {
+   "shot": "11A",
+   "scene": "Grammar coach A",
+   "clip_seconds": 6,
+   "action": "He smiles, starts explaining something, nods and gestures with one hand.",
+   "camera": "Locked-off."
+  },
+  {
+   "shot": "11B",
+   "scene": "Grammar coach B",
+   "clip_seconds": 6,
+   "action": "The hand keeps writing in chalk and finishes the word ENGLISH, then lifts away.",
+   "camera": "Locked-off, close-up."
+  },
+  {
+   "shot": "17",
+   "scene": "Lesson complete",
+   "clip_seconds": 6,
+   "action": "She laughs, throws her hands up and does a small happy bounce. Her hair swings.",
+   "camera": "Locked-off."
+  }
+ ]
+}
