@@ -1,0 +1,11 @@
+Scene clips: Pexels (free licence, pexels.com/license), stand-ins for Stimuler footage.
+confidence: https://www.pexels.com/video/politician-talking-behind-speech-desk-8847883/
+surprise: https://www.pexels.com/video/church-service-28145145/
+work: https://www.pexels.com/video/a-woman-using-laptop-9057182/
+life: https://www.pexels.com/video/women-couple-eating-corn-5706352/
+chat: https://www.pexels.com/video/women-having-conversation-9047387/
+cafe: https://www.pexels.com/video/a-woman-serving-a-customer-at-a-coffee-shop-13737126/
+office: https://www.pexels.com/video/a-woman-discussing-in-front-of-her-colleagues-8554093/
+dinner: https://www.pexels.com/video/customers-in-a-mexican-restaurant-7772235/
+notebook: https://www.pexels.com/video/a-woman-writing-on-a-notebook-9489710/
+celebrate: https://www.pexels.com/video/woman-wearing-medal-celebrating-6265098/
